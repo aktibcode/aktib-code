@@ -30,8 +30,8 @@ const ARTICLES = [
     category: "Décryptage",
     date: "2026-11-18",
     author: "Mbairassem",
-    cover: "assets/images/api.jpg",
-    coverAlt: "Mbairassem, en chemise noire brodée, pose à côté d’une grande prise électrique orange reliée à deux serveurs verts.",
+    cover: "assets/images/api-portrait-v2.jpg",
+    coverAlt: "Mbairassem, en veste sombre et chemise claire à fines rayures, à côté d’une prise dont le câble orange rejoint deux serveurs verts.",
     sources: [
       { title: "Introduction aux API côté client", publisher: "MDN Web Docs", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Introduction" },
       { title: "Vue d’ensemble du protocole HTTP", publisher: "MDN Web Docs", url: "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview" }
@@ -76,8 +76,8 @@ const ARTICLES = [
     category: "Intelligence artificielle",
     date: "2026-11-12",
     author: "Mbairassem",
-    cover: "assets/images/ia.jpg",
-    coverAlt: "Mbairassem tend un jeton orange vers un perroquet mécanique en circuits imprimés, entouré de graphiques.",
+    cover: "assets/images/ia-portrait-v2.jpg",
+    coverAlt: "Mbairassem tient un jeton orange devant un perroquet mécanique et des graphiques.",
     sources: [
       { title: "AI Risk Management Framework", publisher: "NIST", url: "https://www.nist.gov/itl/ai-risk-management-framework" },
       { title: "Attention Is All You Need", publisher: "arXiv", url: "https://arxiv.org/abs/1706.03762" }
@@ -121,7 +121,7 @@ const ARTICLES = [
     category: "Sécurité",
     date: "2026-11-05",
     author: "Mbairassem",
-    cover: "assets/images/https.jpg",
+    cover: "assets/images/https-portrait-v2.jpg",
     coverAlt: "Mbairassem devant une enveloppe scellée, un grand cadenas vert et une clé orange.",
     sources: [
       { title: "HTTPS", publisher: "MDN Web Docs", url: "https://developer.mozilla.org/en-US/docs/Glossary/HTTPS" },
@@ -165,7 +165,7 @@ const ARTICLES = [
     category: "Décryptage",
     date: "2026-10-28",
     author: "Mbairassem",
-    cover: "assets/images/cloud.jpg",
+    cover: "assets/images/cloud-portrait-v2.jpg",
     coverAlt: "Mbairassem dans une allée de serveurs verts, sous un nuage de béton relié par des câbles.",
     sources: [
       { title: "The NIST Definition of Cloud Computing", publisher: "NIST", url: "https://csrc.nist.gov/pubs/sp/800/145/final" },
@@ -209,8 +209,8 @@ const ARTICLES = [
     category: "Fondamentaux",
     date: "2026-10-20",
     author: "Mbairassem",
-    cover: "assets/images/base-de-donnees.jpg",
-    coverAlt: "Mbairassem ouvre un tiroir de classeur rempli de fiches orange dans une salle d’archives.",
+    cover: "assets/images/base-de-donnees-portrait-v2.jpg",
+    coverAlt: "Dans une salle d’archives, Mbairassem trie des fiches orange devant un classeur vert.",
     sources: [
       { title: "Transactions", publisher: "Documentation PostgreSQL", url: "https://www.postgresql.org/docs/current/tutorial-transactions.html" },
       { title: "Index", publisher: "Documentation PostgreSQL", url: "https://www.postgresql.org/docs/current/indexes.html" }
@@ -247,7 +247,7 @@ const ARTICLES = [
     category: "Fondamentaux",
     date: "2026-10-09",
     author: "Mbairassem",
-    cover: "assets/images/web.jpg",
+    cover: "assets/images/web-portrait-v2.jpg",
     coverAlt: "Mbairassem appuie sur un gros bouton orange devant un chronomètre et des fenêtres empilées.",
     sources: [
       { title: "Comment fonctionne le Web", publisher: "MDN Web Docs", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works" },
@@ -294,7 +294,7 @@ const ARTICLES = [
     category: "Culture",
     date: "2026-09-30",
     author: "Mbairassem",
-    cover: "assets/images/open-source.jpg",
+    cover: "assets/images/open-source-portrait-v2.jpg",
     coverAlt: "Mbairassem dans un atelier, un document scellé à la main, entouré d’outils et de plans.",
     sources: [
       { title: "The Open Source Definition", publisher: "Open Source Initiative", url: "https://opensource.org/osd" },
@@ -340,7 +340,7 @@ const ARTICLES = [
     category: "Culture",
     date: "2026-09-22",
     author: "Mbairassem",
-    cover: "assets/images/smartphone.jpg",
+    cover: "assets/images/smartphone-portrait-v2.jpg",
     coverAlt: "Mbairassem tient un smartphone orange surchauffé, entouré de câbles emmêlés, d’engrenages et d’un escargot.",
     sources: [
       { title: "Directive sur la réparation des biens", publisher: "Commission européenne", url: "https://commission.europa.eu/law/law-topic/consumer-protection-law/directive-repair-goods_en" },

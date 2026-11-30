@@ -1242,7 +1242,7 @@ html[data-theme="dark"] .article-card:hover { box-shadow: 7px 7px 0 var(--accent
   border: 1px solid var(--ink);
   background: var(--paper-2);
 }
-.article-cover img { width: 100%; height: auto; aspect-ratio: 16 / 8.4; object-fit: cover; }
+.article-cover img { width: 100%; height: auto; }
 .article-cover figcaption {
   display: flex;
   justify-content: space-between;
@@ -1852,7 +1852,6 @@ html[data-theme="dark"] .article-card:hover { box-shadow: 7px 7px 0 var(--accent
   .article-aside { position: static; order: -1; border-bottom: 1px solid var(--line); padding-bottom: 20px; }
   .toc { grid-template-columns: 1fr 1fr; gap: 0 20px; }
   .aside-share { display: none; }
-  .article-cover img { aspect-ratio: 16 / 10; }
   .about-intro { grid-template-columns: 1fr; }
   .about-founder { grid-template-columns: 1fr; gap: 40px; }
   .founder-photo { max-width: 300px; }
