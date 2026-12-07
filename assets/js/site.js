@@ -162,7 +162,8 @@
     let activeCat = params.get("cat") || "Tous";
     let query = params.get("q") || "";
 
-    if (![...Object.keys(CATEGORIES), "Tous"].includes(activeCat)) activeCat = "Tous";
+    const knownCats = $$(".filter-chip", chipsWrap).map((chip) => chip.dataset.cat);
+    if (!knownCats.includes(activeCat)) activeCat = "Tous";
     if (search) search.value = query;
 
     const empty = document.createElement("div");
@@ -284,20 +285,12 @@
     }
   }
 
-  /* ---------- Pied de page ---------- */
-
-  function initFooter() {
-    const year = $("[data-year]");
-    if (year) year.textContent = `${SITE.year || new Date().getFullYear()}`;
-  }
-
   /* ---------- Démarrage ---------- */
 
   document.addEventListener("DOMContentLoaded", () => {
     initTheme();
     initMenu();
     initCopyButtons();
-    initFooter();
 
     const page = document.body.dataset.page;
     if (page === "articles") initArticlesPage();
