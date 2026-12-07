@@ -37,6 +37,7 @@ const ARTICLES = [
       { title: "StopRansomware Guide", publisher: "CISA", url: "https://www.cisa.gov/stopransomware/ransomware-guide" },
       { title: "Contingency Planning Guide for Federal Information Systems", publisher: "NIST", url: "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final" }
     ],
+    featured: true,
     pullQuote: "Une sauvegarde n’existe pas tant qu’on n’a pas vérifié qu’on sait la restaurer.",
     blocks: [
       { type: "p", text: "Quand on pense « sécurité informatique », on imagine un antivirus, un cadenas, un boîtier qui clignote. Pourtant, la plupart des attaques qui réussissent exploitent deux absences beaucoup plus banales : une mise à jour jamais installée, et une sauvegarde inexistante. Deux gestes ennuyeux, qui protègent plus que tout le reste." },
@@ -170,7 +171,6 @@ const ARTICLES = [
       { title: "Introduction aux API côté client", publisher: "MDN Web Docs", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Introduction" },
       { title: "Vue d’ensemble du protocole HTTP", publisher: "MDN Web Docs", url: "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview" }
     ],
-    featured: true,
     pullQuote: "Une API ne vous donne pas la centrale électrique. Elle vous donne une prise aux normes, et le mode d’emploi.",
     blocks: [
       { type: "p", text: "Vous réservez un train, vous payez par carte, vous consultez la météo sur votre téléphone. Dans les trois cas, un logiciel demande quelque chose à un autre logiciel — et reçoit une réponse en une fraction de seconde. Ce dialogue a un nom : <strong>API</strong>, pour <em>Application Programming Interface</em>, ou « interface de programmation applicative »." },
