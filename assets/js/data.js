@@ -24,6 +24,140 @@ const CATEGORIES = {
 
 const ARTICLES = [
   {
+    slug: "mises-a-jour-sauvegardes-assurance",
+    title: "Mises à jour et sauvegardes : l’assurance tous risques de votre numérique",
+    dek: "On s’imagine qu’il faut un arsenal d’experts pour se protéger. Les deux gestes qui sauvent le plus de monde sont pourtant les plus ennuyeux : mettre à jour, et sauvegarder.",
+    category: "Sécurité",
+    date: "2026-12-23",
+    author: "Mbairassem",
+    cover: "assets/images/mises-a-jour-sauvegardes-portrait-v2.jpg",
+    coverAlt: "Mbairassem devant un bouclier vert coché, un disque dur et une flèche circulaire de sauvegarde.",
+    sources: [
+      { title: "Guide d’hygiène informatique", publisher: "ANSSI", url: "https://cyber.gouv.fr/publications/guide-dhygiene-informatique" },
+      { title: "StopRansomware Guide", publisher: "CISA", url: "https://www.cisa.gov/stopransomware/ransomware-guide" },
+      { title: "Contingency Planning Guide for Federal Information Systems", publisher: "NIST", url: "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final" }
+    ],
+    pullQuote: "Une sauvegarde n’existe pas tant qu’on n’a pas vérifié qu’on sait la restaurer.",
+    blocks: [
+      { type: "p", text: "Quand on pense « sécurité informatique », on imagine un antivirus, un cadenas, un boîtier qui clignote. Pourtant, la plupart des attaques qui réussissent exploitent deux absences beaucoup plus banales : une mise à jour jamais installée, et une sauvegarde inexistante. Deux gestes ennuyeux, qui protègent plus que tout le reste." },
+      { type: "h2", text: "Pourquoi les mises à jour ne sont pas un caprice" },
+      { type: "p", text: "Chaque semaine, des failles sont découvertes dans les systèmes et les applications. Les éditeurs publient alors des correctifs — les mises à jour. Mais une mise à jour annonce aussi, publiquement, la faille qu’elle referme. Les attaquants lisent l’annonce immédiatement et ciblent ceux qui ne l’ont pas encore installée." },
+      { type: "p", text: "La fenêtre entre l’annonce et l’exploitation se compte parfois en heures. « Je clique plus tard » revient à laisser la porte entrouverte en affichant l’heure d’ouverture. Activer les mises à jour automatiques, et redémarrer quand c’est demandé, ferme la plupart des portes sans effort." },
+      { type: "h2", text: "La sauvegarde : votre ceinture de sécurité" },
+      { type: "p", text: "On ne met pas sa ceinture en prévoyant un accident, mais parce qu’il arrive à d’autres. Une sauvegarde fonctionne pareil : elle sert le jour où un disque meurt, où un téléphone est volé, ou où un logiciel malveillant efface tout. La règle de base tient en trois chiffres : <strong>3-2-1</strong>." },
+      { type: "p", text: "Trois copies de ce qui compte. Deux supports différents — par exemple l’ordinateur et un disque externe. Et une copie hors de chez vous, ou hors du réseau de l’entreprise : cloud chiffré, disque confié à un proche, coffre. Si les trois copies dorment dans la même pièce, un incendie ou un vol les emporte ensemble." },
+      { type: "quote", text: "Une sauvegarde n’existe pas tant qu’on n’a pas vérifié qu’on sait la restaurer." },
+      { type: "h2", text: "Le jour où ça arrive : le rançongiciel" },
+      { type: "p", text: "Un <strong>rançongiciel</strong> (ransomware) est un logiciel malveillant qui chiffre vos fichiers, puis réclame une rançon pour les déverrouiller. Les recommandations officielles sont claires : ne pas payer. Payer finance le crime, ne garantit pas la récupération, et vous désigne comme une cible qui paie." },
+      { type: "p", text: "Avec une sauvegarde récente et déconnectée, la catastrophe redevient un désagrément : on efface, on restaure, on continue. Sans sauvegarde, il ne reste que la rançon, la perte définitive ou l’espoir fragile d’un déchiffrement." },
+      { type: "p", text: "Un détail change tout : le disque de sauvegarde doit être <strong>débranché</strong> entre deux copies. Un disque connecté en permanence finit chiffré lui aussi. Et une sauvegarde doit être <strong>testée</strong> : un fichier corrompu, découvert le jour du sinistre, ne sert à rien." },
+      { type: "h2", text: "Et l’antivirus dans tout ça ?" },
+      { type: "p", text: "L’antivirus reste utile : il bloque des logiciels malveillants connus et signale des fichiers suspects. Mais il ne rattrape pas une mise à jour manquante, ne déchiffre pas des fichiers, et ne reconnaît pas toujours un site d’hameçonnage parfaitement imité. C’est un filet, pas une muraille — et un filet n’arrête pas ce qu’on laisse entrer soi-même." },
+      { type: "h2", text: "La check-list des bons réflexes" },
+      { type: "list", items: [
+        "Activer les mises à jour automatiques sur le téléphone, l’ordinateur et les applications.",
+        "Sauvegarder régulièrement : trois copies, deux supports, une hors du domicile ou du réseau.",
+        "Tester la restauration au moins une fois, avant d’en avoir besoin.",
+        "Débrancher le disque de sauvegarde entre deux copies.",
+        "Ne jamais payer une rançon : isoler la machine, signaler, restaurer."
+      ] },
+      { type: "note", title: "Le mot du lexique", text: "Retrouvez la définition de <a href='lexique.html#rancongiciel'>rançongiciel</a>, de <a href='lexique.html#sauvegarde'>sauvegarde</a> et de <a href='lexique.html#chiffrement'>chiffrement</a> dans notre lexique." },
+      { type: "p", text: "La cybersécurité se joue moins dans les exploits spectaculaires que dans la régularité des gestes ennuyeux. Mettre à jour et sauvegarder, ce n’est pas se préparer à l’apocalypse : c’est acheter la tranquillité pour le prix de quelques minutes par semaine." }
+    ],
+    takeaways: [
+      "Mettre à jour ferme des portes que les attaquants connaissent déjà.",
+      "La règle 3-2-1 transforme un rançongiciel en simple désagrément.",
+      "L’antivirus est un filet utile, pas une muraille : il ne remplace ni la mise à jour ni le jugement."
+    ]
+  },
+  {
+    slug: "phishing-pirate-confiance",
+    title: "Le phishing ne pirate pas votre ordinateur, il pirate votre confiance",
+    dek: "Derrière la plupart des piratages, il n’y a pas de code malveillant sophistiqué. Il y a un message bien tourné, un sentiment d’urgence, et un moment d’inattention.",
+    category: "Sécurité",
+    date: "2026-12-16",
+    author: "Mbairassem",
+    cover: "assets/images/phishing-portrait-v2.jpg",
+    coverAlt: "Mbairassem devant un hameçon vert auquel pend une enveloppe scellée, et une bulle orange avec un point d’exclamation.",
+    sources: [
+      { title: "Spam et hameçonnage", publisher: "ANSSI", url: "https://cyber.gouv.fr/publications/spam-et-hameconnage" },
+      { title: "Recognize and Report Phishing", publisher: "CISA", url: "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing" },
+      { title: "How to Recognize and Avoid Phishing Scams", publisher: "Federal Trade Commission", url: "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams" }
+    ],
+    pullQuote: "Le pirate n’attaque pas votre ordinateur. Il attaque votre attention.",
+    blocks: [
+      { type: "p", text: "Un message arrive : « Votre compte sera suspendu dans 24 heures. Cliquez ici pour le vérifier. » Le logo est le bon, le ton est pressant, l’adresse ressemble à s’y méprendre à celle de votre banque. Ce message ne vous informe pas : il vous manipule. C’est une tentative de <strong>phishing</strong>, ou hameçonnage. Et sa cible n’est pas votre machine, mais votre confiance." },
+      { type: "h2", text: "L’arnaque la plus rentable d’Internet" },
+      { type: "p", text: "Casser un système bien protégé demande du temps, des moyens et des compétences rares. Convaincre quelqu’un de livrer lui-même son mot de passe ne demande qu’un message bien rédigé. Voilà pourquoi l’humain est devenu la cible favorite : une grande partie des incidents commence par un clic, une réponse ou un formulaire rempli." },
+      { type: "p", text: "Le phishing ne crochète pas la serrure : il demande gentiment la clé. Et contrairement à une intrusion classique, il laisse peu de traces techniques. Rien à détecter dans le réseau, tout s’est joué dans la conversation." },
+      { type: "quote", text: "Le pirate n’attaque pas votre ordinateur. Il attaque votre attention." },
+      { type: "h2", text: "Anatomie d’un message piégé" },
+      { type: "p", text: "Les messages piégés reposent sur trois leviers. L’<strong>urgence</strong> : un compte suspendu, un colis bloqué, un remboursement qui expire — penser vite, agir avant de vérifier. L’<strong>autorité</strong> : la banque, la police, l’opérateur, le patron. Et le <strong>détail crédible</strong> : un vrai logo, un vrai numéro, une formule qui reprend vos habitudes." },
+      { type: "p", text: "Le plus discret reste le <strong>lien déguisé</strong>. Le texte affiché annonce un site officiel, mais l’adresse réelle mène ailleurs. Sur un téléphone, on n’en voit souvent que le début ; un seul caractère de différence suffit pour atterrir sur une copie du site original, faussement identique." },
+      { type: "h2", text: "Les variantes à connaître" },
+      { type: "list", items: [
+        "<strong>Le SMS piégé (smishing)</strong> : un lien vers un faux site, souvent un « colis en attente » ou un « compte à régulariser ».",
+        "<strong>L’appel vocal (vishing)</strong> : un faux conseiller qui crée l’urgence et vous demande le code reçu par SMS — le code de sa propre tentative de connexion.",
+        "<strong>Le faux support technique</strong> : un message d’erreur alarmant vous invite à appeler un numéro, puis à installer un outil de contrôle à distance.",
+        "<strong>Le QR code détourné</strong> : collé sur une affiche ou envoyé par message, il mène vers un site qui imite un vrai service."
+      ] },
+      { type: "h2", text: "Que vérifier avant de cliquer" },
+      { type: "p", text: "Trois réflexes déjouent l’essentiel. Un, <strong>vérifier l’adresse</strong> : touchez ou survolez le lien pour voir la destination réelle, et comparez le nom de domaine, pas le logo. Deux, <strong>ne jamais céder à l’urgence</strong> : aucune banque sérieuse ne ferme un compte par SMS en vingt-quatre heures. Trois, <strong>repasser par vos propres moyens</strong> : ouvrez l’application officielle ou appelez le numéro imprimé sur votre carte, jamais celui du message." },
+      { type: "note", title: "Vous avez mordu ?", text: "Pas de panique, mais agissez vite. Changez le mot de passe concerné — et partout où il était réutilisé —, déconnectez les sessions actives, prévenez votre banque si un paiement est parti, et signalez le message à l’organisme imité. La rapidité limite les dégâts." },
+      { type: "p", text: "Se protéger du phishing n’exige ni paranoïa ni expert. C’est un réflexe, comme regarder des deux côtés avant de traverser : ralentir une seconde, vérifier qui parle vraiment, et se méfier de toute urgence qu’on vous impose." }
+    ],
+    takeaways: [
+      "Le phishing est une manipulation psychologique, pas un exploit technique.",
+      "L’urgence fabriquée est son arme principale : ralentir désamorce l’attaque.",
+      "Vérifier l’adresse soi-même et ne jamais transmettre un code reçu par SMS bloque la plupart des tentatives."
+    ]
+  },
+  {
+    slug: "mot-de-passe-cle-maison",
+    title: "Votre mot de passe est la clé de toute votre maison numérique",
+    dek: "Réutiliser le même mot de passe partout, c’est donner la même clé à toutes vos serrures. Reprendre le contrôle demande moins d’effort qu’on ne le croit.",
+    category: "Sécurité",
+    date: "2026-12-09",
+    author: "Mbairassem",
+    cover: "assets/images/mot-de-passe-portrait-v2.jpg",
+    coverAlt: "Mbairassem tenant une clé orange devant un grand cadenas vert et un trousseau de clés bleues.",
+    sources: [
+      { title: "Recommandations sur l’authentification multifacteur et les mots de passe", publisher: "ANSSI", url: "https://cyber.gouv.fr/publications/recommandations-sur-lauthentification-multifacteur-et-les-mots-de-passe" },
+      { title: "Digital Identity Guidelines — Authentication and Lifecycle Management", publisher: "NIST", url: "https://pages.nist.gov/800-63-3/sp800-63b.html" },
+      { title: "Have I Been Pwned", publisher: "Troy Hunt", url: "https://haveibeenpwned.com/" }
+    ],
+    pullQuote: "Le vrai danger n’est pas un mot de passe trop simple : c’est le même mot de passe partout.",
+    blocks: [
+      { type: "p", text: "Une messagerie, une banque sur mobile, un réseau social, une boutique en ligne, peut-être un service de streaming : chacun réclame un mot de passe. Et comme personne ne retient trente suites de caractères différentes, la tentation est la même pour tout le monde — réutiliser la même clé partout. C’est exactement ce que les attaquants espèrent." },
+      { type: "h2", text: "La même clé pour toutes les portes" },
+      { type: "p", text: "Un mot de passe, c’est une clé. La réutiliser d’un site à l’autre revient à confier un double de la clé de votre banque au premier commerce venu, en espérant qu’il ne la perdra jamais. Les fuites sont fréquentes : régulièrement, un service se fait voler sa base d’utilisateurs, et des millions de couples identifiant-mot de passe se retrouvent en circulation." },
+      { type: "p", text: "Les attaquants ne s’arrêtent pas là. Ils prennent ces listes et les essaient sur d’autres services : c’est le <strong>bourrage d’identifiants</strong> (credential stuffing). Comme beaucoup de gens recyclent leurs mots de passe, une seule fuite chez un site secondaire peut ouvrir la porte de votre messagerie, puis, de fil en aiguille, de tout le reste." },
+      { type: "h2", text: "Comment une clé se fait copier" },
+      { type: "p", text: "Trois scénarios dominent. La <strong>fuite</strong> : le site stocke mal les mots de passe, ou se fait pirater. La <strong>devinette</strong> : des programmes essaient des millions de combinaisons, en piochant dans les mots de passe les plus courants au monde. Et l’<strong>hameçonnage</strong> : on vous demande gentiment vos identifiants, avec un message qui imite votre banque ou votre opérateur." },
+      { type: "p", text: "Bonne nouvelle : les sites sérieux ne gardent pas votre mot de passe en clair, mais une empreinte (un <em>hash</em>), une sorte de signature impossible à inverser. Mauvaise nouvelle : quand une empreinte fuit, les attaquants la comparent à des dictionnaires d’empreintes connues. Un mot de passe banal tombe en quelques secondes." },
+      { type: "quote", text: "Le vrai danger n’est pas un mot de passe trop simple : c’est le même mot de passe partout." },
+      { type: "h2", text: "Le deuxième verrou : la double authentification" },
+      { type: "p", text: "Même avec un mot de passe volé, on peut rester hors de portée. La <strong>double authentification</strong> ajoute un second verrou : après votre mot de passe, le service réclame un code à usage unique, généré sur votre téléphone ou dans une application dédiée. Le pirate a la clé, mais pas le verrou." },
+      { type: "p", text: "Privilégiez les applications d’authentification — ou mieux, une clé matérielle — aux codes envoyés par SMS, plus faciles à détourner. Et si le service propose des <strong>clés d’accès</strong> (passkeys), essayez-les : votre empreinte digitale ou votre visage remplace le mot de passe, sans rien à retenir." },
+      { type: "h2", text: "Le trousseau : le gestionnaire de mots de passe" },
+      { type: "p", text: "Comment retenir trente mots de passe uniques ? On ne les retient pas : on les range. Un <strong>gestionnaire de mots de passe</strong> génère des mots de passe longs et différents pour chaque site, puis les conserve chiffrés derrière un seul mot de passe maître — votre trousseau. Vous n’avez plus qu’une clé à protéger : celle du trousseau." },
+      { type: "p", text: "L’objection classique — « tout mettre au même endroit, c’est risqué » — se retourne : réutiliser le même mot de passe partout, c’est déjà mettre toutes ses clés dans une seule serrure, et une serrure que des inconnus ont peut-être déjà crochetée." },
+      { type: "h2", text: "Trois idées reçues à jeter" },
+      { type: "list", items: [
+        "<strong>« Un mot de passe très compliqué me protège. »</strong> S’il est réutilisé, la fuite d’un seul site le dévoile partout. L’unicité compte plus que la complexité.",
+        "<strong>« Je n’ai rien à voler. »</strong> Votre compte est une passerelle : usurper votre identité, arnaquer vos contacts, réinitialiser d’autres comptes, atteindre vos photos ou votre argent.",
+        "<strong>« Il faut changer son mot de passe tous les mois. »</strong> Les recommandations ont évolué : un mot de passe long et unique, changé en cas de doute ou de fuite, vaut mieux qu’une rotation forcée qui pousse à la facilité."
+      ] },
+      { type: "note", title: "Le mot du lexique", text: "Retrouvez la définition de <a href='lexique.html#mot-de-passe'>mot de passe</a>, de <a href='lexique.html#double-authentification'>double authentification</a> et de <a href='lexique.html#phishing'>phishing</a> dans notre lexique." },
+      { type: "p", text: "La sécurité ne tient pas à un exploit de mémoire, mais à trois gestes simples : une clé différente par porte, un second verrou, et un trousseau de confiance. Le jour où l’une de vos clés fuite — et statistiquement, cela arrivera — les deux autres gestes limitent les dégâts." }
+    ],
+    takeaways: [
+      "Réutiliser le même mot de passe est le risque numéro un, bien avant la complexité.",
+      "La double authentification arrête l’immense majorité des piratages de comptes.",
+      "Un gestionnaire de mots de passe vaut mieux qu’une mémoire héroïque."
+    ]
+  },
+  {
     slug: "api-prise-electrique",
     title: "Une API, c’est une prise électrique pour logiciels",
     dek: "Derrière chaque paiement en ligne, chaque bulletin météo et chaque réponse de chatbot, il y a une API. Voici ce que c’est, sans jargon.",
@@ -392,13 +526,17 @@ const LEXIQUE = [
   { term: "Code source", category: "Développement", definition: "Texte écrit par des humains dans un langage de programmation, qui décrit le fonctionnement d’un logiciel. Il est compilé ou interprété pour être exécuté.", article: "open-source-licence" },
   { term: "Cookie", category: "Web", definition: "Petit fichier déposé par un site dans votre navigateur. Il sert à mémoriser une session ou des préférences, et parfois à vous suivre à des fins publicitaires.", article: "https-cadenas" },
   { term: "DNS", category: "Web", definition: "Annuaire d’Internet : il traduit les noms de domaine (aktibcode.com) en adresses IP compréhensibles par les machines.", article: "clic-page-300ms" },
+  { term: "Double authentification", category: "Sécurité", definition: "Second verrou ajouté au mot de passe : un code à usage unique ou une confirmation sur un appareil de confiance. Elle bloque la plupart des piratages de comptes.", article: "mot-de-passe-cle-maison" },
   { term: "HTTPS", category: "Sécurité", definition: "Version chiffrée et authentifiée du protocole HTTP. Elle protège la conversation entre le navigateur et le serveur au moyen de TLS.", article: "https-cadenas" },
   { term: "Index", category: "Fondamentaux", definition: "Structure qui trie certaines données pour accélérer les recherches, comme l’index d’un livre. Il accélère les lectures mais alourdit les écritures.", article: "base-de-donnees-classeur" },
   { term: "Latence", category: "Infrastructure", definition: "Délai entre une demande et le début de la réponse. Une latence faible donne une impression de réactivité ; elle dépend surtout de la distance et du réseau.", article: "clic-page-300ms" },
   { term: "LLM", category: "Intelligence artificielle", definition: "Grand modèle de langage (Large Language Model). Système entraîné à prédire la suite probable d’un texte, ce qui lui permet de rédiger, résumer ou converser.", article: "ia-perroquet-statistique" },
+  { term: "Mot de passe", category: "Sécurité", definition: "Secret qui prouve votre identité pour vous connecter. Sa force dépend moins de sa complexité que de son unicité : un mot de passe différent par service.", article: "mot-de-passe-cle-maison" },
   { term: "Open source", category: "Culture", definition: "Logiciel dont la licence garantit le droit d’exécuter, d’étudier, de modifier et de redistribuer le code source. Ce n’est pas synonyme de gratuit.", article: "open-source-licence" },
   { term: "Phishing", category: "Sécurité", definition: "Hameçonnage : message ou site imitant une organisation de confiance pour vous pousser à révéler un mot de passe ou à effectuer un paiement.", article: "https-cadenas" },
   { term: "Protocole", category: "Web", definition: "Ensemble de règles qui permettent à des machines de communiquer. HTTP, TCP et TLS sont des protocoles aux rôles complémentaires.", article: "clic-page-300ms" },
+  { term: "Rançongiciel", category: "Sécurité", definition: "Logiciel malveillant qui chiffre vos fichiers puis réclame une rançon pour les déverrouiller. Une sauvegarde récente et déconnectée est la meilleure parade.", article: "mises-a-jour-sauvegardes-assurance" },
+  { term: "Sauvegarde", category: "Sécurité", definition: "Copie des données conservée à part, pour restaurer après une panne, un vol ou un rançongiciel. Règle 3-2-1 : trois copies, deux supports, une hors site.", article: "mises-a-jour-sauvegardes-assurance" },
   { term: "Serveur", category: "Infrastructure", definition: "Ordinateur ou logiciel qui répond à des demandes envoyées par d’autres machines (les clients). Il peut servir des pages web, des fichiers ou des API.", article: "clic-page-300ms" },
   { term: "Token", category: "Intelligence artificielle", definition: "Petite unité de texte (souvent un morceau de mot) utilisée par les modèles de langage. Le modèle prédit le token suivant, pas la phrase entière.", article: "ia-perroquet-statistique" },
   { term: "Transaction", category: "Fondamentaux", definition: "Ensemble d’opérations sur une base de données qui réussit entièrement ou est entièrement annulé. Elle empêche les états à moitié mis à jour.", article: "base-de-donnees-classeur" }
