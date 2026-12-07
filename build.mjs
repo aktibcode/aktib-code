@@ -328,8 +328,8 @@ const readingRange = Math.min(...minutes) === Math.max(...minutes)
 
 function updateCounts(html) {
   return html
-    .replace(/(<a href="articles\.html">Articles <span>)[^<]+(<\/span>)/g, `$1${String(ARTICLES.length).padStart(2, "0")}$2`)
-    .replace(/(<a href="lexique\.html">Lexique <span>)[^<]+(<\/span>)/g, `$1${LEXIQUE.length}$2`)
+    .replace(/(<a href="\/?articles\.html">Articles <span>)[^<]+(<\/span>)/g, `$1${String(ARTICLES.length).padStart(2, "0")}$2`)
+    .replace(/(<a href="\/?lexique\.html">Lexique <span>)[^<]+(<\/span>)/g, `$1${LEXIQUE.length}$2`)
     .replace(/(data-stat="articles">)[^<]+/g, `$1${ARTICLES.length}`)
     .replace(/(data-stat="notions">)[^<]+/g, `$1${LEXIQUE.length}`)
     .replace(/(data-stat="themes">)[^<]+/g, `$1${Object.keys(CATEGORIES).length}`)
@@ -592,7 +592,6 @@ function buildArticle(a) {
   ${footer()}
 
   <div class="toast" role="status" aria-live="polite"></div>
-  <script src="assets/js/data.js"></script>
   <script src="assets/js/site.js"></script>
 </body>
 </html>`;
